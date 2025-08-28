@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pn">
+  <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+
+    <div class="background">
+        <div class="navbar animated-section">
+            <h3 class="randeep">SEJAL</h3>
+            <h3 class="singh">RANA</h3>
+            <div class="nav-h2-tags">
+                <h2><a href="projects.html">PROJECTS</a></h2>
+            </div>
+        </div>
+    </div>
+    <div class="profile-photo">
+        <img 
+          src="https://i.postimg.cc/5yQJqykz/Whats-App-Image-2025-08-28-at-11-31-26-ca4d5e6d.jpg" 
+          onclick="this.classList.toggle('colored')" 
+          class="bw-image">
+          <button class="click-hint" id="clickHint">↑ Click on the image ↑</button>
+      </div>
+      
+      <div class="bio-quote animated-section">
+        <h3>Bridging Design and <br> <span class="development">Development </span> to Build <br> Seamless User Experiences</h3>
+      </div>
+
+      <div class="bio animated-section">
+        <p>Sejal Rana, an innovative UI/UX Designer <br> based in Chandigarh, specializing in blending <br> advanced technology with creative design, <br> creating unique, user-friendly digital <br> experiences, and engaging audiences.</p>
+      </div>
+
+      <a href="https://www.linkedin.com/in/sejalranaa" target="_blank" style="text-decoration: none; color: inherit;">
+  <div class="contact-me animated-section">
+      <h2>Contact me</h2>
+      <i class="fa-solid fa-arrow-up-right-from-square"></i>
+      <p>Have some <br> questions?</p>
+  </div>
+</a>
+
+
+      <div class="techstack animated-section">
+        <img src="https://i.postimg.cc/2SNwQrtq/Chat-GPT-Image-May-12-2025-06-46-16-PM.png">
+        <h2>Tech <span class="stack">Stack </span></h2>
+        <div class="tech-list">
+            <p class="line">__________________________________________________</p>
+            <h3>HTML, CSS,  JavaScript</h3>
+            <p class="line">__________________________________________________</p>
+            <h3>Figma</h3>
+            <p class="line">__________________________________________________</p>
+            <h3>Adobe Illustrator</h3>
+        </div>
+      </div>
+
+      <div class="socials animated-section">
+  <a href="https://www.linkedin.com/in/sejalranaa" target="_blank" style="text-decoration: none; color: inherit;">
+    <p>LINKEDIN</p>
+  </a>
+
+  <a href="https://www.instagram.com/sejalranaaaa" target="_blank" style="text-decoration: none; color: inherit;">
+    <p>INSTAGRAM</p>
+  </a>
+
+  <a href="https://github.com/Sejalranaa" target="_blank" style="text-decoration: none; color: inherit;">
+    <p>GITHUB</p>
+  </a>
+</div>
+
+    <script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const img = document.querySelector(".profile-photo img");
+    const sections = document.querySelectorAll(".animated-section");
+
+    img.addEventListener("click", () => {
+      img.classList.add("colored");
+
+      setTimeout(() => {
+        sections.forEach(section => {
+          section.classList.add("visible");
+        });
+      }, 0);
+    });
+  });
+</script>
+
+  </body>
+</html>

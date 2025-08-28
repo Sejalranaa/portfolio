@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+.background{
+    background-color: white;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    margin-top: 13px;
+}
+
+.navbar{
+    height: 10vh;
+    width: 208vh;
+    background-color: #e3ccbb;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+}
+
+.randeep{
+    font-family: 'Outfit';
+    margin-left: 20px;
+    font-weight: 300;
+    font-size: medium;
+    font-style: italic;
+}
+
+.singh{
+    font-family: 'Outfit';
+    margin-left: 6px;
+    font-weight: 600;
+    font-size: medium;
+}
+
+.nav-h2-tags{
+    margin-left: 890px;
+    font-family: 'Outfit';
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    font-size: x-small;
+}
+
+.nav-h2-tags h2{
+    font-weight: 300;
+    margin-left: 200px;
+}
+
+.nav-h2-tags a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.nav-h2-tags a:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.image-1 {
+    margin-top: -612px;
+    margin-left: 73px;
+}
+
+.image-1 img{
+    width: 230px;
+    height: auto;
+    border-radius: 8px;
+    transform: rotate(-90deg);
+}
+
+.project1{
+    width: 963px;
+    height: 225px;
+    border-radius: 8px;
+    background-color: #e3ccbb;
+    margin-top: -290px;
+    margin-left: 380px;
+}
+
+.project1 h3{
+    padding-left: 15px;
+    padding-top: 10px;
+    text-align: justify;
+    font-weight: 500;
+    font-family: 'Outfit';
+    font-size: xx-large;
+}
+
+.project1 p{
+    padding-left: 32px;
+    padding-top: 30px;
+    text-align: justify;
+    font-weight: 300;
+    font-family: 'Outfit';
+    font-size: medium;
+    text-align: justify;
+
+}
+
+.project2 h3{
+    padding-left: 15px;
+    padding-top: 10px;
+    text-align: justify;
+    font-weight: 500;
+    font-family: 'Outfit';
+    font-size: xx-large;
+}
+
+.project2 p{
+    padding-left: 32px;
+    padding-top: 15px;
+    text-align: justify;
+    font-weight: 300;
+    font-family: 'Outfit';
+    font-size: medium;
+    text-align: justify;
+
+}
+
+.project2{
+    width: 963px;
+    height: 225px;
+    border-radius: 8px;
+    background-color: #e3ccbb;
+    margin-top: 25px;
+    margin-left: 20px;
+}
+
+.image-2 {
+    margin-top: -225px;
+    margin-left: 1000px;
+}
+
+.image-2 img{
+    width: 345px;
+    height: 225px;
+    border-radius: 8px;
+}

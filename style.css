@@ -1,0 +1,262 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+.background{
+    background-color: white;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    margin-top: 13px;
+}
+
+.navbar{
+    height: 10vh;
+    width: 208vh;
+    background-color: #e3ccbb;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+}
+
+.randeep{
+    font-family: 'Outfit';
+    margin-left: 20px;
+    font-weight: 300;
+    font-size: medium;
+    font-style: italic;
+}
+
+.singh{
+    font-family: 'Outfit';
+    margin-left: 6px;
+    font-weight: 600;
+    font-size: medium;
+}
+
+.nav-h2-tags{
+    margin-left: 890px;
+    font-family: 'Outfit';
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    font-size: x-small;
+}
+
+.nav-h2-tags h2{
+    font-weight: 300;
+    margin-left: 200px;
+}
+
+.nav-h2-tags a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.nav-h2-tags a:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.profile-photo{
+    margin-top: -500px;
+}
+
+.profile-photo img {
+    width: 200px;
+    height: auto;
+    border-radius: 8px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    filter: grayscale(100%);
+    transition: all 0.5s ease;
+    cursor: pointer;
+}
+  
+.profile-photo img.colored {
+    filter: grayscale(0%);
+    transform: translate(5%, -80%) scale(1.1);
+}
+
+.bio-quote{
+    height: 294px;
+    width: 647px;
+    background-color: #e3ccbb;
+    margin-left: 15px;
+    border-radius: 8px;
+    display: flex;
+    position: relative;
+    top: -59px;
+    font-family: 'Outfit';
+    font-size: xx-large;
+    text-align: justify;
+}
+
+.bio-quote h3{
+    padding-left: 15px;
+    padding-top: 110px;
+    text-align: justify;
+    font-weight: 500;
+}
+
+.development{
+    font-weight: 200;
+    font-style: italic;
+}
+
+.bio{
+    height: 200px;
+    width: 500px;
+    background-color: #e3ccbb;
+    margin-left: 15px;
+    margin-top: -40px;
+    border-radius: 8px;
+}
+
+.bio p{
+    padding-left: 15px;
+    padding-right: 150px;
+    padding-top: 70px;
+    font-family: 'Outfit';
+    font-weight: 300;
+}
+
+.contact-me{
+    height: 200px;
+    width: 370px;
+    background-color: #A47149;
+    margin-left: 530px;
+    margin-top: -200px;
+    border-radius: 8px;
+    font-family: 'Outfit';
+}
+
+.contact-me h2{
+    font-size: xx-large;
+    font-weight: 600;
+    margin-left: 15px;
+    padding-top: 133px;
+    color: #FAF4EF;
+}
+
+.contact-me i{
+    margin-left: 340px;
+    position: relative;
+    top: -161px;
+    color: #FAF4EF;
+}
+
+.contact-me p{
+    margin-left: 15px;
+    position: relative;
+    top: -180px;
+    font-size: small;
+    color: #FAF4EF;
+}
+
+.techstack{
+    width: 432px;
+    height: 420px;
+    background-color: #e3ccbb;
+    border-radius: 8px;
+    margin-left: 915px;
+    margin-top: -514px;
+}
+
+.techstack img{
+    width: 200px;
+    height: auto;
+    margin-left: 15px;
+    margin-top: 15px;
+    border-radius: 8px;
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+}
+
+.techstack .line{
+    color: #A47149;
+    margin-left: 15px;
+    margin-top: -8px;
+}
+
+.techstack h2{
+    margin-left: 240px;
+    font-family: 'Outfit';
+    margin-top: -30px;
+    margin-left: 300px;
+    color: #3a3a3a;
+}
+
+.stack{
+    font-style: italic;
+    font-weight: 400;
+}
+
+.tech-list{
+    display: flex;
+    flex-direction: column;
+    height: 230px;
+    justify-content: space-between;
+}
+
+.techstack .tech-list h3{
+    font-family: 'Outfit';
+    margin-left: 16px;
+    font-weight: 600;
+    font-size: large;
+    color: #3a3a3a;
+}
+
+.socials{
+    width: 432px;
+    height: 75px;
+    background-color: #e3ccbb;
+    border-radius: 8px;
+    margin-left: 915px;
+    margin-top: 17px;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    font-family: 'Outfit';
+    font-size: smaller;
+    color: #3a3a3a;
+    font-weight: 500;
+}
+
+.animated-section{
+    opacity: 0;
+    transform: scale(0.5);
+    transition: all 0.6s ease;
+}
+
+.animated-section.visible{
+    opacity: 1;
+    transform: scale(1);
+}
+
+.click-hint {
+        position: absolute;
+        top: calc(50% + 145px); /* below the photo */
+        left: 50%;
+        transform: translateX(-50%);
+        background-color: #4c4c4c;
+        color: #FAF4EF;
+        font-family: 'Outfit';
+        font-size: medium;
+        font-weight: 500;
+        padding: 8px 22px;
+        border-radius: 8px;
+        opacity: 0.9;
+        transition: opacity 0.3s ease;
+        cursor: pointer;
+      }
+      .click-hint.hidden {
+        opacity: 0;
+        pointer-events: none;
+      }
